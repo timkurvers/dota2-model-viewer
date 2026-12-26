@@ -144,7 +144,9 @@ For a full overview of options, see its help: `npm run screenshot`.
   opposed to retrieving the right one directly from the Dota 2 game files.
 
 - Only portraits listed in Dota 2's internal game file `scripts/npc/portraits.txt`
-  are currently supported.
+  are currently supported. If portraits are not being applied correctly, remove the
+  `scripts/npc/portraits.txt` file from the extract folder (`VRF_EXTRACT_PATH`)
+  and restart.
 
 - To debug the [ValveResourceFormat] decompiler, set the `DEBUG` environment variable
   to `vrf:*`, for example: `DEBUG=vrf:* npm run start`.
