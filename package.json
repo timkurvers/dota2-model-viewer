@@ -16,7 +16,7 @@
   "dependencies": {
     "dat.gui": "^0.7.7",
     "debug": "^4.3.2",
-    "express": "^4.21.2",
+    "express": "^4.22.3",
     "mobx": "^6.1.4",
     "morgan": "^1.10.1",
     "puppeteer": "^13.5.1",
